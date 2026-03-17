@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1773640535373",
+    "name": "Jayant",
+    "email": "jayant@gmail.com",
+    "course": "CSE",
+    "year": 2,
+    "createdAt": "2026-03-16T05:55:35.373Z",
+    "updatedAt": "2026-03-16T05:55:35.373Z"
+  },
+  {
+    "id": "1773640758553",
+    "name": "Jayant",
+    "email": "jayant@gmail.com",
+    "course": "CSE",
+    "year": 3,
+    "createdAt": "2026-03-16T05:59:18.553Z",
+    "updatedAt": "2026-03-16T05:59:18.553Z"
+  },
+  {
+    "id": "1773640897784",
+    "name": "Jayant",
+    "email": "jayant@gmail.com",
+    "course": "CSE",
+    "year": 3,
+    "createdAt": "2026-03-16T06:01:37.784Z",
+    "updatedAt": "2026-03-16T06:01:37.784Z"
+  }
+]
